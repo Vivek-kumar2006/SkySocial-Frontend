@@ -7,17 +7,15 @@ export default {
   theme: {
     extend: {
       colors: {
-        // Modern Indigo Brand Color
-        primary: "#4f46e5", // Indigo-600
-        primaryHover: "#4338ca", // Indigo-700
+        // CHANGE THIS BACK TO BLUE
+        primary: "#0ea5e9", // Sky-500 (Beautiful Bright Blue)
+        primaryHover: "#0284c7", // Sky-600 (Darker Blue for hover)
         
-        // Backgrounds
-        bgLight: "#f9fafb", // Gray-50
+        // Keep these if you like the light background
+        bgLight: "#f9fafb", 
         cardWhite: "#ffffff",
-        
-        // Text
-        textMain: "#111827", // Gray-900
-        textLight: "#6b7280", // Gray-500
+        textMain: "#111827", 
+        textLight: "#6b7280", 
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
